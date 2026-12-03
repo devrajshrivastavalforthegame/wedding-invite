@@ -76,7 +76,7 @@ export const wedding = {
       title: "Groom's Family",
       surname: 'Sinha Family',
       blessingsFrom: 'With the divine blessings of our beloved Grandparents',
-      parents: 'Son of Smt. Deepti & Shri Shyam Sinha',
+      parents: 'Son of Smt. Deepti & Shri Sanjay Kumar',
       familyNote:
         'Looking forward to welcoming you with warmth, affection, and folded hands.',
     },
