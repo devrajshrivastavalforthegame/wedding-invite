@@ -65,18 +65,18 @@ export const wedding = {
       surname: 'Shrivastava Family',
       blessingsFrom: 'With the divine blessings of our beloved Grandparents',
       parents:
-        'Daughter of Smt. Babita & Shri Rajendra Kumar Shrivastava',
+        'Daughter of Smt. Babita & Shri Rajendra Kumar Shrivastava (Raja)',
       parentDesignation:
-        '(Raja) Member of MPCCI & National Secretary of Akhil Bharitye Kayastha Mahasabha',
+        'Member of MPCCI & National Secretary of Akhil Bharitye Kayastha Mahasabha',
       familyNote:
         'Warmly inviting you to celebrate the joyous occasion with the entire Shrivastava family and relatives.',
     },
     groom: {
       side: 'groom' as const,
       title: "Groom's Family",
-      surname: 'Vats Family',
+      surname: 'Sinha Family',
       blessingsFrom: 'With the divine blessings of our beloved Grandparents',
-      parents: 'Son of Smt. Deepti & Shri Shyam Vats',
+      parents: 'Son of Smt. Deepti & Shri Shyam Sinha',
       familyNote:
         'Looking forward to welcoming you with warmth, affection, and folded hands.',
     },

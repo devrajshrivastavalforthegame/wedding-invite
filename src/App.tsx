@@ -243,7 +243,7 @@ function WeddingCelebrationPage() {
                       <div className="heirloom-photo-viewport">
                         {!photoError ? (
                           <img
-                            src="/images/couple-placeholder.png"
+                            src="/images/couple-photo.jpg"
                             alt="Isha & Yatharth - Wedding Couple"
                             className="couple-photo"
                             onError={() => setPhotoError(true)}
